@@ -10,11 +10,8 @@ import java.util.Objects;
 public class Product {
 
     private Long id;
-    @NotBlank(message = "Name is required")
     private String name;
-    @Min(value = 0, message = "Quantity must be non-negative")
     private Integer quantity;
-    @PositiveOrZero(message = "Price must be positive")
     private Double price;
 
     public Product() {

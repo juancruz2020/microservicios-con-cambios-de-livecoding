@@ -19,8 +19,6 @@ public class DataInitializer implements CommandLineRunner {
         this.productRepositoryPort = productRepositoryPort;
     }
 
-    @Value("${app.max-items-per-page}")
-    private int maxItemsPerPage;
 
 
     @Override
@@ -29,9 +27,6 @@ public class DataInitializer implements CommandLineRunner {
             productRepositoryPort.save(new Product("Laptop", 10, 999.99));
             productRepositoryPort.save(new Product("Mouse", 50, 29.99));
             productRepositoryPort.save(new Product("Teclado", 30, 79.99));
-            productRepositoryPort.save(new Product("Monitor", 40, 99.99));
-            productRepositoryPort.save(new Product("Tablet", 50, 99.99));
-            System.out.println(maxItemsPerPage + " items per page");
         }
     }
 }

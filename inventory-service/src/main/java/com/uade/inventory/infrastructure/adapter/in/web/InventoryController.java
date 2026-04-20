@@ -34,7 +34,7 @@ public class InventoryController {
     }
 
     @PostMapping("/products")
-    public ResponseEntity<Product> createProduct(@Valid @RequestBody Product product) {
+    public ResponseEntity<Product> createProduct( @RequestBody Product product) {
         return ResponseEntity.ok(productUseCase.createProduct(product));
     }
 
